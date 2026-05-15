@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nutan Industrial Pack
 
-## Getting Started
+Industrial B2B website for Nutan Industrial Pack, built with Next.js App Router, Tailwind CSS, Framer Motion, and Supabase.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Homepage, About, Products, Contact, and dynamic product detail pages
+- Admin dashboard for products, inquiries, categories, and homepage content
+- Inquiry forms with Supabase storage
+- WhatsApp floating button
+- SEO metadata, sitemap, robots file, loading state, and not-found page
+- Mobile responsive layout and smooth animations
+
+## Local development
+
+```powershell
+npm.cmd install
+npm.cmd run dev -- --port 3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Admin
 
-## Learn More
+```text
+http://localhost:3000/admin/login
+```
 
-To learn more about Next.js, take a look at the following resources:
+Default local admin credentials:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+Email: admin@nutanindustrialpack.com
+Password: admin12345
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Supabase
 
-## Deploy on Vercel
+Run `supabase/schema.sql` in your Supabase SQL editor and create a public storage bucket named `product-images`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Required environment variables:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+NEXT_PUBLIC_SUPABASE_URL
+NEXT_PUBLIC_SUPABASE_ANON_KEY
+SUPABASE_SERVICE_ROLE_KEY
+ADMIN_EMAIL
+ADMIN_PASSWORD
+ADMIN_SESSION_SECRET
+```
+
+## Deployment
+
+See [DEPLOYMENT.md](DEPLOYMENT.md).
