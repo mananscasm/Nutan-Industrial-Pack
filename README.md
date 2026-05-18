@@ -24,19 +24,6 @@ Open:
 http://localhost:3000
 ```
 
-## Admin
-
-```text
-http://localhost:3000/admin/login
-```
-
-Default local admin credentials:
-
-```text
-Email: admin@nutanindustrialpack.com
-Password: admin12345
-```
-
 ## Supabase
 
 Run `supabase/schema.sql` in your Supabase SQL editor and create a public storage bucket named `product-images`.
